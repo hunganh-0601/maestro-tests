@@ -1,0 +1,52 @@
+url: https://www.tutorialspoint.com/selenium/practice/text-box.php
+---
+# GIVEN the Chrome browser is launched
+- launchApp
+
+# THEN the Text Box page is displayed
+- assertVisible: Text Box
+
+# AND the user taps on Full Name field
+- tapOn: Full Name
+
+# AND the user inputs a random full name
+- inputRandomPersonName
+
+# THEN the full name is entered successfully
+- takeScreenshot: ./Submission/username
+
+# AND the user taps on Email field
+- tapOn:
+    id: email
+
+# AND the user inputs a random email
+- inputRandomEmail
+
+# THEN the email is entered successfully
+- takeScreenshot: ./Submission/email
+
+# AND the user taps on Address field
+- tapOn:
+    id: address
+
+# AND the user inputs the current address
+- inputText: 62A/4.TP Ho Chi Minh
+
+# THEN the address is entered successfully
+- takeScreenshot: ./Submission/address
+
+# AND the user taps on Password field
+- tapOn:
+    id: password
+
+# AND the user inputs a password
+- inputText: 123456
+
+# THEN the password is entered successfully
+- takeScreenshot: ./Submission/password
+
+# AND the user taps on Submit button
+- tapOn: Submit
+
+# THEN the form is submitted successfully
+- takeScreenshot: ./Submission/successful submission

@@ -1,0 +1,33 @@
+appId: https://www.tutorialspoint.com/selenium/practice/check-box.php
+---
+- launchApp
+- tapOn:
+    text:
+    index: 0
+# THEN Sub Level options should be visible
+- assertVisible: "Sub Level 1 "
+- assertVisible: Sub Level 2
+# AND the Sub Level state is captured
+- takeScreenshot: ./Checkbox/sublv12
+# And the user expands the Sub Level
+- tapOn:
+    text:
+    index: 1
+#THEN all Last Level options should be visible
+- assertVisible: "Last Level 1 "
+- assertVisible: "Last Level 2 "
+- assertVisible: "Last Level 3 "
+- assertVisible: "Last Level 4 "
+#AND the Last Level visibility is captured
+- takeScreenshot: ./Checkbox/lastlv1234
+#AND The user selects all Last Level checkboxes
+- tapOn:
+    id: c_io_1
+- tapOn:
+    id: c_io_2
+- tapOn:
+    id: c_io_3
+- tapOn:
+    id: c_io_4
+# THEN all Last Level checkboxes are selected successfully
+- takeScreenshot: ./Checkbox/check_lastlv1234

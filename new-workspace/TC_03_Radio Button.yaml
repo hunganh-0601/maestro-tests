@@ -1,0 +1,16 @@
+url: https://www.tutorialspoint.com/selenium/practice/radio-button.php
+---
+# GIVEN the browser is launched
+- launchApp
+# AND the user selects the radio button "I got two"
+- tapOn: igottwo
+# THEN the result message for option two should be displayed
+- assertVisible:
+    id: check
+- takeScreenshot: ./RadioButton/Yes
+# AND the user selects the radio button "I got three"
+- tapOn: igotthree
+# THEN the result message for option three should be displayed
+- assertVisible:
+    id: check1
+- takeScreenshot: ./RadioButton/Impressive
